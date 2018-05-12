@@ -1,5 +1,3 @@
-# Filters syntax
-
 - Each line is a new rule
 - By default, each rule considered a case insensitive keyword 
 - Unless the rule is RegExp matching to this template `/pattern/flags`
