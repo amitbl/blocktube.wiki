@@ -1,3 +1,6 @@
+### Version 0.2.1
+- Fix fatal error with /feed/history page
+
 ### Version 0.2
 - Added context menus for easier blocking on the fly
 - Added Video ID blocking option
