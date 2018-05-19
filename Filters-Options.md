@@ -13,6 +13,7 @@
    // match all videos containing two or more '!' in a row
    /!{2,}/i
 ```
+**When using RegExp DO NOT use the global ('g') flag or you'll have undesired results**
 
 ## Notes
 - ALL videos, comments, playlists of matching channels are blocked too
