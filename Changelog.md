@@ -1,3 +1,11 @@
+### Version 0.2.3
+- Fix RegExp with 'g' flag
+- Fix broken YouTube context menus
+- Livestream chat filtering now working
+
+### Version 0.2.2
+- Fix an issue where the extension did not work on some situations
+
 ### Version 0.2.1
 - Fix fatal error with /feed/history page
 
