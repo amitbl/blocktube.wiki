@@ -10,7 +10,7 @@
 - Fix fatal error with /feed/history page
 
 ### Version 0.2
-- Added context menus for easier blocking on the fly
+- Added context menus for easier blocking on the fly [(More Info)](https://github.com/amitbl/blocktube/wiki/Context-Menus)
 - Added Video ID blocking option
 - Added the option to block YouTube generated mixes/playlists
 - Embedded videos on 3rd websites are also blocked now
