@@ -1,4 +1,4 @@
-Welcome to the blocktube wiki!
+**If you just installed the extension, refresh any open YouTube tabs before continuing**
 
 ## Contents
 [Setting up your rules](https://github.com/amitbl/blocktube/wiki/Filters-Options)  
