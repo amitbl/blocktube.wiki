@@ -1,3 +1,6 @@
+### Version 0.2.4
+- Bugfix in Firefox
+
 ### Version 0.2.3
 - Fix RegExp with 'g' flag
 - Fix broken YouTube context menus
