@@ -1,3 +1,10 @@
+### Version 0.2.6
+- Fix broken history deletion button
+- Performance improvements
+
+### Version 0.2.5
+- Bugfix in Firefox
+
 ### Version 0.2.4
 - Bugfix in Firefox
 
