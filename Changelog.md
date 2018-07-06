@@ -1,3 +1,12 @@
+### Version 0.2.9
+- Fix missing channel blocking in search results (#10)
+
+### Version 0.2.8
+- Fix compatibility issue with Iridium extension
+
+### Version 0.2.7
+- Minor bugfix
+
 ### Version 0.2.6
 - Fix broken history deletion button
 - Performance improvements
