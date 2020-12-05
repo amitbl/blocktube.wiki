@@ -1,3 +1,8 @@
+## Editor shortcuts
+*Works only while in focus in one of the text-areas*
+- CTRL+F to search
+- F11 to toggle fullscreen mode
+
 ## Filters syntax
 - Each line is a new rule
 - By default, each rule considered a case insensitive keyword 
